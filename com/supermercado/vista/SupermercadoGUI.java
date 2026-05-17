@@ -88,11 +88,11 @@ public class SupermercadoGUI extends JFrame {
      * y los distribuye equitativamente entre un número fijo de cajeras (hilos).
      */
     private void iniciarSimulacion() {
-        btnIniciar.setEnabled(false); // Deshabilitar para evitar múltiples clicks
-        textAreaLogs.setText(""); // Limpiar logs
+        btnIniciar.setEnabled(false);
+        textAreaLogs.setText(""); 
         
         int numClientes = (Integer) spinnerClientes.getValue();
-        int numCajerasFijas = 4; // Número fijo de cajas operando en el supermercado
+        int numCajerasFijas = 2; 
         
         agregarMensaje("--- INICIANDO SIMULACIÓN DE COBRO EN EL SUPERMERCADO ---");
         agregarMensaje("Se generarán " + numClientes + " clientes dinámicamente.");
